@@ -1,0 +1,42 @@
+# Cynaris Internship — Sarvam AI Startup (AI / ML Intern)
+
+1-month AI / ML internship deliverables for **Sarvam AI Startup** (Bengaluru — regional language NLP), organized by week.
+
+## Project Brief
+Build a REST **text summarization API** using **FastAPI** that condenses long articles into **3–5 sentence summaries**, supports **English (`en`) and one regional language (`hi` — Hindi)**, and includes interactive **Swagger docs (`/docs`)**.
+
+## Repository Structure
+
+| Folder | Milestone | Key Files & Highlights |
+|---|---|---|
+| [`week1/`](./week1) | **Week 1: Dataset Prep + Baseline** | `Week1_1Page_Summary.pdf`, `week1_eda_and_baseline.py`, `week1_eda_and_baseline.ipynb`, cleaned datasets, plots, and baseline metrics (`aiml_user_churn.csv`, `aiml_support_tickets.csv`, `aiml_tech_tests.json`, + curated 20 EN / 5 HI corpus) |
+| [`week2/`](./week2) | **Week 2: FastAPI API (< 2s) + ROUGE-1 >= 0.35** | `app/main.py` (FastAPI + Swagger `/docs`), `app/summarizer.py` (`tfidf_textrank` + MMR, EN & HI), `Week2_Report_and_Metrics.pdf`, `week2_summarization_api_eval.ipynb`, `results/metric_table.md`, `results/latency_evidence.log`, `docs/openapi.json`, `tests/test_api.py` |
+
+## Key Verified Results
+
+### Week 1 — Data Prep & Baselines (`seed=42`)
+- **User Churn (`aiml_user_churn.csv`, n=50):** LogReg CV5 Acc `0.94` | Decision Tree CV5 Acc `0.96`
+- **Support Tickets (`aiml_support_tickets.csv`, n=30):** 4 literal `NULL` satisfaction scores audited & handled (all unresolved); 30/30 tickets linked to churned users
+- **Tech Tests (`aiml_tech_tests.json`, n=20):** Skill-only LogReg CV5 Acc `0.95`
+- **Summarization Lead-3 Baseline:** English ROUGE-1 **`0.3347`** | Hindi ROUGE-1 **`0.4197`**
+
+### Week 2 — FastAPI Summarization API & Held-Out Evaluation
+- **English (20 test articles):** ROUGE-1 F1 **`0.3544`** (target `>= 0.35` ✅), ROUGE-2 **`0.1166`**, ROUGE-L **`0.2610`**
+- **English HTTP Round-Trip Latency:** Mean **`8.54 ms`**, Max **`9.78 ms`** (SLA `< 2000 ms` ✅)
+- **Hindi (5 regional-language articles):** ROUGE-1 F1 **`0.4788`**, Max Latency **`9.21 ms`** ✅
+- **`aiml_tech_tests.json` Endpoints:** Mean **`9.25 ms`**, Max **`10.46 ms`** ✅
+- **Automated Tests:** `pytest -v` → **6/6 passed**
+
+## Run Week 2 Locally (Live Swagger UI)
+```bash
+cd week2
+pip install -r requirements.txt
+uvicorn app.main:app --reload
+# Open http://127.0.0.1:8000/docs
+```
+
+## Direct Links for Portal Submission
+- **Week 1 Folder:** `https://github.com/ANISH99-9/cynaris-internship-anish/tree/main/week1`
+- **Week 2 Folder:** `https://github.com/ANISH99-9/cynaris-internship-anish/tree/main/week2`
+- **Week 2 Notebook:** `https://github.com/ANISH99-9/cynaris-internship-anish/blob/main/week2/week2_summarization_api_eval.ipynb`
+- **Week 2 Metrics Table:** `https://github.com/ANISH99-9/cynaris-internship-anish/blob/main/week2/results/metric_table.md`
