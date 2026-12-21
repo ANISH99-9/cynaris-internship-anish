@@ -1,0 +1,37 @@
+Sarvam AI Startup — Week 2 Working Evidence Log
+Timestamp (UTC): 2026-12-21T09:27:07.998022+00:00
+Acceptance Criteria: API latency < 2000 ms | ROUGE-1 >= 0.35 on 20 test articles
+Health endpoint warm-up: 9.008 ms
+--------------------------------------------------------------------------------------------
+ID     Lang Method          Sents HTTP ms   API ms    R1-F1   R2-F1   RL-F1   SLA  
+--------------------------------------------------------------------------------------------
+EN01   en   tfidf_textrank  4     9.003     4.040     0.3575  0.1130  0.2235  PASS 
+EN02   en   tfidf_textrank  4     9.783     3.345     0.3842  0.1600  0.3277  PASS 
+EN03   en   tfidf_textrank  4     9.335     3.535     0.4578  0.2073  0.3012  PASS 
+EN04   en   tfidf_textrank  4     8.960     3.189     0.4277  0.1911  0.3648  PASS 
+EN05   en   tfidf_textrank  4     9.724     3.502     0.3185  0.0774  0.2166  PASS 
+EN06   en   tfidf_textrank  4     9.330     3.317     0.3721  0.1412  0.2326  PASS 
+EN07   en   tfidf_textrank  4     9.285     3.185     0.2716  0.0500  0.1852  PASS 
+EN08   en   tfidf_textrank  4     8.770     3.057     0.3506  0.0789  0.2597  PASS 
+EN09   en   tfidf_textrank  4     7.394     2.872     0.4151  0.0764  0.2516  PASS 
+EN10   en   tfidf_textrank  4     7.730     3.111     0.3882  0.2024  0.3294  PASS 
+EN11   en   tfidf_textrank  4     7.699     3.185     0.4121  0.2209  0.3758  PASS 
+EN12   en   tfidf_textrank  4     7.817     2.989     0.3401  0.0414  0.2313  PASS 
+EN13   en   tfidf_textrank  4     8.323     3.031     0.2368  0.0400  0.1579  PASS 
+EN14   en   tfidf_textrank  4     7.925     3.115     0.3787  0.1078  0.2840  PASS 
+EN15   en   tfidf_textrank  4     8.649     3.063     0.3333  0.1127  0.2639  PASS 
+EN16   en   tfidf_textrank  4     8.197     3.065     0.4459  0.1507  0.2838  PASS 
+EN17   en   tfidf_textrank  4     8.260     2.957     0.3007  0.1325  0.2745  PASS 
+EN18   en   tfidf_textrank  4     7.984     2.846     0.3205  0.1039  0.2179  PASS 
+EN19   en   tfidf_textrank  4     8.401     3.135     0.3401  0.0690  0.2721  PASS 
+EN20   en   tfidf_textrank  4     8.227     3.106     0.2361  0.0563  0.1667  PASS 
+HI01   hi   tfidf_textrank  3     8.041     2.679     0.4925  0.2424  0.4030  PASS 
+HI02   hi   tfidf_textrank  3     8.132     2.556     0.5588  0.4179  0.4412  PASS 
+HI03   hi   tfidf_textrank  3     9.207     3.131     0.5143  0.2174  0.3714  PASS 
+HI04   hi   tfidf_textrank  3     7.744     2.656     0.4341  0.1890  0.2946  PASS 
+HI05   hi   tfidf_textrank  3     7.947     2.851     0.3942  0.0889  0.2628  PASS 
+--------------------------------------------------------------------------------------------
+ENGLISH (n=20) MEAN ROUGE-1 F1: 0.3544  (target >= 0.35 -> PASS)
+ENGLISH (n=20) MEAN / P95 / MAX HTTP LATENCY: 8.54 ms / 9.73 ms / 9.78 ms  (SLA < 2000 ms -> PASS)
+HINDI   (n=5)  MEAN ROUGE-1 F1: 0.4788  | MAX HTTP LATENCY: 9.21 ms  (SLA -> PASS)
+AIML_TECH_TESTS.JSON (n=20 candidates) MEAN / MAX API LATENCY: 9.25 ms / 10.46 ms  (SLA -> PASS)

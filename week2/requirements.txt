@@ -1,0 +1,13 @@
+fastapi>=0.110.0
+uvicorn>=0.27.0
+pydantic>=2.0.0
+numpy>=1.24.0
+matplotlib>=3.7.0
+seaborn>=0.12.0
+httpx>=0.26.0
+pytest>=8.0.0
+reportlab>=4.0.0
+nbformat>=5.9.0
+# Optional HuggingFace abstractive backend (enable via ENABLE_HF_BACKEND=1):
+# transformers>=4.38.0
+# torch>=2.1.0

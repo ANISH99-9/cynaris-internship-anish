@@ -1,0 +1,20 @@
+{
+  "sla_ms": 2000.0,
+  "english_20_http_latency_ms": {
+    "mean": 8.54,
+    "median": 8.362,
+    "p95": 9.727,
+    "max": 9.783,
+    "all_passed": true
+  },
+  "hindi_5_http_latency_ms": {
+    "mean": 8.214,
+    "max": 9.207,
+    "all_passed": true
+  },
+  "tech_tests_20_latency_ms": {
+    "mean": 9.253,
+    "max": 10.465,
+    "all_passed": true
+  }
+}

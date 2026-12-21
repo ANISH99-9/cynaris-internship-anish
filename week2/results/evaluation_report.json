@@ -1,0 +1,136 @@
+{
+  "project": "Sarvam AI Startup — Week 2: FastAPI Summarization API & Evaluation",
+  "timestamp_utc": "2026-12-21T09:27:13.248860+00:00",
+  "acceptance_criteria": {
+    "latency_under_2s_en": true,
+    "latency_under_2s_hi": true,
+    "rouge1_ge_035_en_20": true,
+    "sentences_3_to_5_en": true,
+    "swagger_openapi_exported": true
+  },
+  "english_lead_n": {
+    "count": 20,
+    "rouge1_p_mean": 0.348,
+    "rouge1_r_mean": 0.3239,
+    "rouge1_f1_mean": 0.3347,
+    "rouge1_f1_min": 0.2568,
+    "rouge1_f1_max": 0.4295,
+    "rouge2_f1_mean": 0.1108,
+    "rougeL_f1_mean": 0.2353,
+    "http_latency_mean_ms": 5.931,
+    "http_latency_median_ms": 5.624,
+    "http_latency_p95_ms": 7.07,
+    "http_latency_max_ms": 10.946,
+    "api_latency_mean_ms": 0.349,
+    "all_under_2s": true,
+    "all_sentences_3_to_5": true,
+    "articles_meeting_035": 4
+  },
+  "english_tfidf_textrank": {
+    "count": 20,
+    "rouge1_p_mean": 0.3276,
+    "rouge1_r_mean": 0.3872,
+    "rouge1_f1_mean": 0.3544,
+    "rouge1_f1_min": 0.2361,
+    "rouge1_f1_max": 0.4578,
+    "rouge2_f1_mean": 0.1166,
+    "rougeL_f1_mean": 0.261,
+    "http_latency_mean_ms": 8.54,
+    "http_latency_median_ms": 8.362,
+    "http_latency_p95_ms": 9.727,
+    "http_latency_max_ms": 9.783,
+    "api_latency_mean_ms": 3.182,
+    "all_under_2s": true,
+    "all_sentences_3_to_5": true,
+    "articles_meeting_035": 11
+  },
+  "hindi_lead_n": {
+    "count": 5,
+    "rouge1_p_mean": 0.4653,
+    "rouge1_r_mean": 0.3832,
+    "rouge1_f1_mean": 0.4197,
+    "rouge1_f1_min": 0.3622,
+    "rouge1_f1_max": 0.5036,
+    "rouge2_f1_mean": 0.1859,
+    "rougeL_f1_mean": 0.2642,
+    "http_latency_mean_ms": 5.338,
+    "http_latency_median_ms": 5.461,
+    "http_latency_p95_ms": 5.919,
+    "http_latency_max_ms": 5.97,
+    "api_latency_mean_ms": 0.252,
+    "all_under_2s": true,
+    "all_sentences_3_to_5": true,
+    "articles_meeting_035": 5
+  },
+  "hindi_tfidf_textrank": {
+    "count": 5,
+    "rouge1_p_mean": 0.5365,
+    "rouge1_r_mean": 0.4357,
+    "rouge1_f1_mean": 0.4788,
+    "rouge1_f1_min": 0.3942,
+    "rouge1_f1_max": 0.5588,
+    "rouge2_f1_mean": 0.2311,
+    "rougeL_f1_mean": 0.3546,
+    "http_latency_mean_ms": 8.214,
+    "http_latency_median_ms": 8.041,
+    "http_latency_p95_ms": 8.992,
+    "http_latency_max_ms": 9.207,
+    "api_latency_mean_ms": 2.775,
+    "all_under_2s": true,
+    "all_sentences_3_to_5": true,
+    "articles_meeting_035": 5
+  },
+  "tech_tests_integration": {
+    "summary_endpoint": {
+      "source_file": "aiml_tech_tests.json",
+      "total_candidates": 20,
+      "passed": 14,
+      "failed": 6,
+      "pass_rate": 0.7,
+      "track_distribution": {
+        "data_analyst": 6,
+        "ml_engineer": 8,
+        "not_assigned": 6
+      },
+      "skill_means": {
+        "python_score": 76.05,
+        "sql_score": 76.1,
+        "ml_fundamentals": 72.15,
+        "data_wrangling": 77.3,
+        "model_evaluation": 68.8
+      },
+      "mean_overall_percentile": 72.35
+    },
+    "candidate_summary_latency_mean_ms": 9.253,
+    "candidate_summary_latency_max_ms": 10.465,
+    "all_under_2s": true,
+    "sample_summaries": [
+      {
+        "candidate_id": "C001",
+        "name": "Rahul Sharma",
+        "pass": true,
+        "latency_ms": 9.339,
+        "summary": "Candidate Rahul Sharma (C001) completed the AI/ML technical test on 2026-10-05. Their scores were Python 82, SQL 75, ML fundamentals 70, data wrangling 88, and model evaluation 65. Their strongest competency is data wrangling (88/100), while model evaluation (65/100) is the primary growth area."
+      },
+      {
+        "candidate_id": "C002",
+        "name": "Priya Nair",
+        "pass": true,
+        "latency_ms": 8.902,
+        "summary": "Candidate Priya Nair (C002) completed the AI/ML technical test on 2026-10-05. Their scores were Python 91, SQL 88, ML fundamentals 85, data wrangling 93, and model evaluation 80. Their strongest competency is data wrangling (93/100), while model evaluation (80/100) is the primary growth area."
+      },
+      {
+        "candidate_id": "C003",
+        "name": "Arjun Mehta",
+        "pass": false,
+        "latency_ms": 9.295,
+        "summary": "Candidate Arjun Mehta (C003) completed the AI/ML technical test on 2026-10-06. Their scores were Python 55, SQL 60, ML fundamentals 48, data wrangling 52, and model evaluation 45. Their strongest competency is SQL (60/100), while model evaluation (45/100) is the primary growth area."
+      }
+    ]
+  },
+  "sample_article_summary": {
+    "id": "EN01",
+    "title": "Bengaluru Startups Push Sovereign Voice AI for Rural India",
+    "summary": "Several AI startups headquartered in Bengaluru are investing heavily in sovereign speech and language models designed specifically for Indian languages. Unlike global foundation models that train primarily on English internet text, these teams collect high-quality conversational audio across rural districts in Karnataka, Tamil Nadu, Uttar Pradesh, and Maharashtra. To overcome data scarcity, startups are partnering with state universities, community radio stations, and agricultural cooperatives to gather consented voice recordings. According to pilot studies across three districts, voice interfaces reduced transaction drop-off rates by nearly forty percent among first-time digital users."
+  }
+}
