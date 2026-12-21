@@ -1,0 +1,202 @@
+{
+  "project": "Sarvam AI Startup — Week 1: Dataset Prep & Baseline",
+  "random_seed": 42,
+  "churn": {
+    "file": "aiml_user_churn.csv",
+    "rows": 50,
+    "columns": 11,
+    "missing_before": 0,
+    "missing_after": 0,
+    "duplicates": 0,
+    "spend_mismatches": 0,
+    "churn_rate": 0.32,
+    "churned_count": 16,
+    "retained_count": 34,
+    "churned_vs_retained": {
+      "tickets_mean_churned": 8.38,
+      "tickets_mean_retained": 1.74,
+      "inactivity_days_churned": 35.19,
+      "inactivity_days_retained": 5.0
+    },
+    "plan_distribution": {
+      "basic": 26,
+      "premium": 16,
+      "enterprise": 8
+    },
+    "gender_distribution": {
+      "M": 25,
+      "F": 25
+    },
+    "numeric_summary": {
+      "age": {
+        "mean": 26.12,
+        "std": 3.47,
+        "min": 20.0,
+        "max": 33.0
+      },
+      "tenure_months": {
+        "mean": 6.34,
+        "std": 5.09,
+        "min": 1.0,
+        "max": 20.0
+      },
+      "monthly_charge": {
+        "mean": 1333.0,
+        "std": 463.62,
+        "min": 799.0,
+        "max": 1999.0
+      },
+      "total_spend": {
+        "mean": 10095.66,
+        "std": 10675.45,
+        "min": 799.0,
+        "max": 39980.0
+      },
+      "login_frequency_monthly": {
+        "mean": 15.96,
+        "std": 8.48,
+        "min": 2.0,
+        "max": 31.0
+      },
+      "support_tickets_raised": {
+        "mean": 3.86,
+        "std": 3.61,
+        "min": 0.0,
+        "max": 13.0
+      },
+      "last_login_days_ago": {
+        "mean": 14.66,
+        "std": 17.2,
+        "min": 1.0,
+        "max": 65.0
+      }
+    },
+    "train_size": 35,
+    "test_size": 15,
+    "models": {
+      "LogisticRegression": {
+        "test_accuracy": 1.0,
+        "test_precision": 1.0,
+        "test_recall": 1.0,
+        "test_f1": 1.0,
+        "test_roc_auc": 1.0,
+        "cv5_accuracy_mean": 0.94,
+        "cv5_accuracy_std": 0.08,
+        "cv5_f1_mean": 0.86,
+        "confusion_matrix": [
+          [
+            10,
+            0
+          ],
+          [
+            0,
+            5
+          ]
+        ]
+      },
+      "DecisionTree": {
+        "test_accuracy": 1.0,
+        "test_precision": 1.0,
+        "test_recall": 1.0,
+        "test_f1": 1.0,
+        "test_roc_auc": 1.0,
+        "cv5_accuracy_mean": 0.96,
+        "cv5_accuracy_std": 0.08,
+        "cv5_f1_mean": 0.9,
+        "confusion_matrix": [
+          [
+            10,
+            0
+          ],
+          [
+            0,
+            5
+          ]
+        ]
+      }
+    }
+  },
+  "support_tickets": {
+    "file": "aiml_support_tickets.csv",
+    "rows": 30,
+    "columns": 10,
+    "missing_before_total": 4,
+    "null_satisfaction_count": 4,
+    "all_nulls_on_unresolved": true,
+    "duplicates": 0,
+    "median_satisfaction_used_for_impute": 3.0,
+    "resolved_rate": 0.8667,
+    "mean_resolution_hours": 33.4,
+    "median_resolution_hours": 27.5,
+    "mean_satisfaction_non_null": 3.19,
+    "category_counts": {
+      "billing": 10,
+      "technical": 10,
+      "account": 8,
+      "feature_request": 2
+    },
+    "channel_counts": {
+      "email": 12,
+      "chat": 10,
+      "phone": 8
+    },
+    "tickets_from_churned_users": 30,
+    "date_range": [
+      "2026-10-02",
+      "2026-12-06"
+    ]
+  },
+  "tech_tests": {
+    "file": "aiml_tech_tests.json",
+    "rows": 20,
+    "columns": 11,
+    "null_recommended_track": 6,
+    "all_null_tracks_failed": true,
+    "pass_count": 14,
+    "fail_count": 6,
+    "pass_rate": 0.7,
+    "track_distribution": {
+      "ml_engineer": 8,
+      "data_analyst": 6,
+      "not_assigned": 6
+    },
+    "mean_overall_percentile": 72.35,
+    "skill_means": {
+      "python_score": 76.05,
+      "sql_score": 76.1,
+      "ml_fundamentals": 72.15,
+      "data_wrangling": 77.3,
+      "model_evaluation": 68.8
+    },
+    "models_leakage_free_cv5": {
+      "LogisticRegression": {
+        "cv5_accuracy_mean": 0.95,
+        "cv5_accuracy_std": 0.1,
+        "cv5_f1_mean": 0.96
+      },
+      "DecisionTree": {
+        "cv5_accuracy_mean": 0.95,
+        "cv5_accuracy_std": 0.1,
+        "cv5_f1_mean": 0.96
+      }
+    }
+  },
+  "summarization_corpus": {
+    "file": "summarization_articles_20.json",
+    "english_count": 20,
+    "hindi_count": 5,
+    "english_avg_article_words": 199.2,
+    "english_avg_ref_words": 72.9,
+    "hindi_avg_article_words": 147.0,
+    "lead3_baseline_english": {
+      "rouge1_f1": 0.3347,
+      "rouge2_f1": 0.1108,
+      "rougeL_f1": 0.2353
+    },
+    "lead3_baseline_hindi": {
+      "rouge1_f1": 0.4197,
+      "rouge2_f1": 0.1859,
+      "rougeL_f1": 0.2642
+    }
+  }
+}
