@@ -1,0 +1,165 @@
+{
+  "project": "Sample Language Labs — Week 1 Improved: All 5 Official Datasets & Baselines",
+  "random_seed": 42,
+  "p99_articles": {
+    "file": "p99_test_articles.csv",
+    "sha256": "0093852490f8",
+    "rows": 20,
+    "columns": 4,
+    "missing": 0,
+    "duplicate_ids": 0,
+    "language_counts": {
+      "en": 10,
+      "hi": 10
+    },
+    "city_distribution": {
+      "Nandpur": 10,
+      "Kesarganj": 6,
+      "Devnagar": 4
+    },
+    "en_avg_article_words": 77.3,
+    "en_avg_ref_words": 23.3,
+    "hi_avg_article_words": 66.4,
+    "hi_avg_ref_words": 24.4,
+    "article_sentences_by_lang": {
+      "en": 8,
+      "hi": 7
+    },
+    "ref_sentences_by_lang": {
+      "en": 2,
+      "hi": 2
+    },
+    "cost_crore_range": [
+      5.0,
+      81.0
+    ],
+    "residents_range": [
+      300,
+      3900
+    ],
+    "lead_baselines": {
+      "lead_2": {
+        "en": {
+          "rouge1_f1": 0.5393,
+          "rouge2_f1": 0.3805,
+          "rougeL_f1": 0.5393
+        },
+        "hi": {
+          "rouge1_f1": 0.6023,
+          "rouge2_f1": 0.4539,
+          "rougeL_f1": 0.5605
+        },
+        "all": {
+          "rouge1_f1": 0.5708,
+          "rouge2_f1": 0.4172,
+          "rougeL_f1": 0.5499
+        }
+      },
+      "lead_3": {
+        "en": {
+          "rouge1_f1": 0.5816,
+          "rouge2_f1": 0.4069,
+          "rougeL_f1": 0.4675
+        },
+        "hi": {
+          "rouge1_f1": 0.6467,
+          "rouge2_f1": 0.4786,
+          "rougeL_f1": 0.498
+        },
+        "all": {
+          "rouge1_f1": 0.6142,
+          "rouge2_f1": 0.4428,
+          "rougeL_f1": 0.4828
+        }
+      },
+      "lead_4": {
+        "en": {
+          "rouge1_f1": 0.6593,
+          "rouge2_f1": 0.4248,
+          "rougeL_f1": 0.5355
+        },
+        "hi": {
+          "rouge1_f1": 0.6407,
+          "rouge2_f1": 0.4751,
+          "rougeL_f1": 0.5209
+        },
+        "all": {
+          "rouge1_f1": 0.65,
+          "rouge2_f1": 0.45,
+          "rougeL_f1": 0.5282
+        }
+      }
+    }
+  },
+  "p99_data_dictionary_sha256": "a72c5bc75546",
+  "churn": {
+    "file": "aiml_user_churn.csv",
+    "sha256": "3af03d7e876d",
+    "rows": 50,
+    "columns": 11,
+    "missing": 0,
+    "duplicates": 0,
+    "churn_rate": 0.32,
+    "churned_count": 16,
+    "tickets_mean_churned": 8.38,
+    "tickets_mean_retained": 1.74,
+    "models": {
+      "LogisticRegression": {
+        "test_accuracy": 1.0,
+        "test_precision": 1.0,
+        "test_recall": 1.0,
+        "test_f1": 1.0,
+        "test_roc_auc": 1.0,
+        "cv5_accuracy_mean": 0.94,
+        "cv5_accuracy_std": 0.08,
+        "cv5_f1_mean": 0.86
+      },
+      "DecisionTree": {
+        "test_accuracy": 1.0,
+        "test_precision": 1.0,
+        "test_recall": 1.0,
+        "test_f1": 1.0,
+        "test_roc_auc": 1.0,
+        "cv5_accuracy_mean": 0.96,
+        "cv5_accuracy_std": 0.08,
+        "cv5_f1_mean": 0.9
+      }
+    }
+  },
+  "support_tickets": {
+    "file": "aiml_support_tickets.csv",
+    "sha256": "5ac32e004f34",
+    "rows": 30,
+    "columns": 10,
+    "null_satisfaction_count": 4,
+    "all_nulls_unresolved": true,
+    "median_impute_value": 3.0,
+    "resolved_rate": 0.8667,
+    "mean_resolution_hours": 33.4,
+    "tickets_from_churned_users": 30
+  },
+  "tech_tests": {
+    "file": "aiml_tech_tests.json",
+    "sha256": "0728426481d7",
+    "rows": 20,
+    "columns": 11,
+    "null_recommended_track": 6,
+    "pass_count": 14,
+    "pass_rate": 0.7,
+    "track_distribution": {
+      "ml_engineer": 8,
+      "data_analyst": 6,
+      "not_assigned": 6
+    },
+    "models_cv5": {
+      "LogisticRegression": {
+        "cv5_accuracy_mean": 0.95,
+        "cv5_f1_mean": 0.96
+      },
+      "DecisionTree": {
+        "cv5_accuracy_mean": 0.95,
+        "cv5_f1_mean": 0.96
+      }
+    }
+  }
+}

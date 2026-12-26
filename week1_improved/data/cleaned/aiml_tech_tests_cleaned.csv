@@ -1,0 +1,21 @@
+candidate_id,name,date,python_score,sql_score,ml_fundamentals,data_wrangling,model_evaluation,overall_percentile,pass,recommended_track,pass_int,recommended_track_clean,python_score_z,sql_score_z,ml_fundamentals_z,data_wrangling_z,model_evaluation_z
+C001,Rahul Sharma,2026-10-05,82,75,70,88,65,78,True,data_analyst,1,data_analyst,0.4218,-0.0928,-0.1536,0.746,-0.2626
+C002,Priya Nair,2026-10-05,91,88,85,93,80,91,True,ml_engineer,1,ml_engineer,1.0599,1.0043,0.9178,1.0946,0.7741
+C003,Arjun Mehta,2026-10-06,55,60,48,52,45,40,False,,0,not_assigned,-1.4924,-1.3588,-1.7249,-1.764,-1.6449
+C004,Sneha Krishnan,2026-10-06,78,82,76,80,72,79,True,data_analyst,1,data_analyst,0.1383,0.4979,0.275,0.1883,0.2212
+C005,Vikram Reddy,2026-10-07,88,70,92,75,90,85,True,ml_engineer,1,ml_engineer,0.8472,-0.5148,1.4178,-0.1604,1.4652
+C006,Anjali Singh,2026-10-07,62,58,55,64,50,52,False,,0,not_assigned,-0.9961,-1.5276,-1.2249,-0.9273,-1.2993
+C007,Rohan Patel,2026-10-08,95,92,88,96,85,95,True,ml_engineer,1,ml_engineer,1.3435,1.3419,1.1321,1.3038,1.1196
+C008,Divya Nambiar,2026-10-08,74,79,71,77,68,74,True,data_analyst,1,data_analyst,-0.1453,0.2448,-0.0821,-0.0209,-0.0553
+C009,Karthik Iyer,2026-10-09,58,65,62,60,55,48,False,,0,not_assigned,-1.2797,-0.9368,-0.7249,-1.2062,-0.9537
+C010,Meera Subramaniam,2026-10-09,86,84,79,89,77,86,True,ml_engineer,1,ml_engineer,0.7054,0.6667,0.4893,0.8158,0.5667
+C011,Arun Kumar,2026-10-10,72,76,68,74,65,71,True,data_analyst,1,data_analyst,-0.2871,-0.0084,-0.2964,-0.2301,-0.2626
+C012,Lakshmi Venkat,2026-10-10,93,89,91,95,88,93,True,ml_engineer,1,ml_engineer,1.2017,1.0887,1.3463,1.2341,1.3269
+C013,Suresh Pillai,2026-10-11,48,52,45,50,42,35,False,,0,not_assigned,-1.9887,-2.034,-1.9391,-1.9034,-1.8522
+C014,Nandini Rao,2026-10-11,80,83,77,82,74,81,True,data_analyst,1,data_analyst,0.28,0.5823,0.3464,0.3277,0.3594
+C015,Deepak Joshi,2026-10-12,67,71,64,69,60,62,False,,0,not_assigned,-0.6416,-0.4304,-0.5821,-0.5787,-0.6082
+C016,Pooja Mishra,2026-10-12,89,86,83,91,81,88,True,ml_engineer,1,ml_engineer,0.9181,0.8355,0.7749,0.9552,0.8432
+C017,Ravi Shankar,2026-10-13,76,80,73,78,70,76,True,data_analyst,1,data_analyst,-0.0035,0.3292,0.0607,0.0488,0.0829
+C018,Kavitha Murthy,2026-10-13,84,87,80,86,78,84,True,ml_engineer,1,ml_engineer,0.5636,0.9199,0.5607,0.6066,0.6358
+C019,Sanjay Gupta,2026-10-14,53,57,50,55,47,38,False,,0,not_assigned,-1.6342,-1.612,-1.582,-1.5548,-1.5066
+C020,Revathi Chandran,2026-10-14,90,88,86,92,84,91,True,ml_engineer,1,ml_engineer,0.989,1.0043,0.9892,1.0249,1.0505
