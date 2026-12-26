@@ -1,0 +1,592 @@
+{
+  "openapi": "3.1.0",
+  "info": {
+    "title": "Sample Language Labs \u2014 Text Summarization API (v2 Improved)",
+    "description": "REST API condensing long **English (`en`)** and **Hindi (`hi`)** articles into **3\u20135 sentence summaries** under a **2-second latency SLA**, with interactive Swagger docs, live ROUGE evaluation, and built-in endpoints for the official **`p99_test_articles.csv` (20 EN+HI articles)** and **`aiml_tech_tests.json`** packs.",
+    "version": "2.0.0"
+  },
+  "paths": {
+    "/health": {
+      "get": {
+        "tags": [
+          "System"
+        ],
+        "summary": "Health Check",
+        "operationId": "health_check_health_get",
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "title": "Response Health Check Health Get"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/summarize": {
+      "post": {
+        "tags": [
+          "Summarization"
+        ],
+        "summary": "Summarize",
+        "operationId": "summarize_summarize_post",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/SummarizeRequest"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/SummarizeResponse"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/summarize/batch": {
+      "post": {
+        "tags": [
+          "Summarization"
+        ],
+        "summary": "Summarize Batch",
+        "operationId": "summarize_batch_summarize_batch_post",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/BatchSummarizeRequest"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/BatchSummarizeResponse"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/evaluate/rouge": {
+      "post": {
+        "tags": [
+          "Evaluation"
+        ],
+        "summary": "Evaluate Rouge",
+        "operationId": "evaluate_rouge_evaluate_rouge_post",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/RougeRequest"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/RougeResponse"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/articles/benchmark": {
+      "get": {
+        "tags": [
+          "Official p99 Benchmark"
+        ],
+        "summary": "List Benchmark Articles",
+        "operationId": "list_benchmark_articles_articles_benchmark_get",
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "title": "Response List Benchmark Articles Articles Benchmark Get"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/articles/{article_id}/summarize": {
+      "post": {
+        "tags": [
+          "Official p99 Benchmark"
+        ],
+        "summary": "Summarize Benchmark Article",
+        "operationId": "summarize_benchmark_article_articles__article_id__summarize_post",
+        "parameters": [
+          {
+            "name": "article_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "title": "Article Id"
+            }
+          },
+          {
+            "name": "min_sentences",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "integer",
+              "default": 3,
+              "title": "Min Sentences"
+            }
+          },
+          {
+            "name": "max_sentences",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "integer",
+              "default": 5,
+              "title": "Max Sentences"
+            }
+          },
+          {
+            "name": "method",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "enum": [
+                "tfidf_textrank",
+                "lead_n"
+              ],
+              "type": "string",
+              "default": "tfidf_textrank",
+              "title": "Method"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "title": "Response Summarize Benchmark Article Articles  Article Id  Summarize Post"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/tech-tests/summary": {
+      "get": {
+        "tags": [
+          "Provided Data Pack"
+        ],
+        "summary": "Tech Tests Summary",
+        "operationId": "tech_tests_summary_tech_tests_summary_get",
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "title": "Response Tech Tests Summary Tech Tests Summary Get"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/tech-tests/{candidate_id}/summary": {
+      "post": {
+        "tags": [
+          "Provided Data Pack"
+        ],
+        "summary": "Tech Test Candidate Summary",
+        "operationId": "tech_test_candidate_summary_tech_tests__candidate_id__summary_post",
+        "parameters": [
+          {
+            "name": "candidate_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "title": "Candidate Id"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/SummarizeResponse"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "components": {
+    "schemas": {
+      "BatchSummarizeRequest": {
+        "properties": {
+          "items": {
+            "items": {
+              "$ref": "#/components/schemas/SummarizeRequest"
+            },
+            "type": "array",
+            "maxItems": 50,
+            "minItems": 1,
+            "title": "Items"
+          }
+        },
+        "type": "object",
+        "required": [
+          "items"
+        ],
+        "title": "BatchSummarizeRequest"
+      },
+      "BatchSummarizeResponse": {
+        "properties": {
+          "count": {
+            "type": "integer",
+            "title": "Count"
+          },
+          "total_latency_ms": {
+            "type": "number",
+            "title": "Total Latency Ms"
+          },
+          "mean_latency_ms": {
+            "type": "number",
+            "title": "Mean Latency Ms"
+          },
+          "all_under_2s_sla": {
+            "type": "boolean",
+            "title": "All Under 2S Sla"
+          },
+          "results": {
+            "items": {
+              "$ref": "#/components/schemas/SummarizeResponse"
+            },
+            "type": "array",
+            "title": "Results"
+          }
+        },
+        "type": "object",
+        "required": [
+          "count",
+          "total_latency_ms",
+          "mean_latency_ms",
+          "all_under_2s_sla",
+          "results"
+        ],
+        "title": "BatchSummarizeResponse"
+      },
+      "HTTPValidationError": {
+        "properties": {
+          "detail": {
+            "items": {
+              "$ref": "#/components/schemas/ValidationError"
+            },
+            "type": "array",
+            "title": "Detail"
+          }
+        },
+        "type": "object",
+        "title": "HTTPValidationError"
+      },
+      "RougeRequest": {
+        "properties": {
+          "candidate_summary": {
+            "type": "string",
+            "minLength": 1,
+            "title": "Candidate Summary"
+          },
+          "reference_summary": {
+            "type": "string",
+            "minLength": 1,
+            "title": "Reference Summary"
+          }
+        },
+        "type": "object",
+        "required": [
+          "candidate_summary",
+          "reference_summary"
+        ],
+        "title": "RougeRequest"
+      },
+      "RougeResponse": {
+        "properties": {
+          "rouge1": {
+            "$ref": "#/components/schemas/RougeScores"
+          },
+          "rouge2": {
+            "$ref": "#/components/schemas/RougeScores"
+          },
+          "rougeL": {
+            "$ref": "#/components/schemas/RougeScores"
+          },
+          "meets_rouge1_target": {
+            "type": "boolean",
+            "title": "Meets Rouge1 Target"
+          }
+        },
+        "type": "object",
+        "required": [
+          "rouge1",
+          "rouge2",
+          "rougeL",
+          "meets_rouge1_target"
+        ],
+        "title": "RougeResponse"
+      },
+      "RougeScores": {
+        "properties": {
+          "precision": {
+            "type": "number",
+            "title": "Precision"
+          },
+          "recall": {
+            "type": "number",
+            "title": "Recall"
+          },
+          "f1": {
+            "type": "number",
+            "title": "F1"
+          }
+        },
+        "type": "object",
+        "required": [
+          "precision",
+          "recall",
+          "f1"
+        ],
+        "title": "RougeScores"
+      },
+      "SummarizeRequest": {
+        "properties": {
+          "text": {
+            "type": "string",
+            "minLength": 40,
+            "title": "Text",
+            "description": "Source article text."
+          },
+          "language": {
+            "type": "string",
+            "enum": [
+              "en",
+              "hi"
+            ],
+            "title": "Language",
+            "description": "'en' (English) or 'hi' (Hindi).",
+            "default": "en"
+          },
+          "min_sentences": {
+            "type": "integer",
+            "maximum": 5.0,
+            "minimum": 1.0,
+            "title": "Min Sentences",
+            "default": 3
+          },
+          "max_sentences": {
+            "type": "integer",
+            "maximum": 7.0,
+            "minimum": 1.0,
+            "title": "Max Sentences",
+            "default": 5
+          },
+          "method": {
+            "type": "string",
+            "enum": [
+              "tfidf_textrank",
+              "lead_n",
+              "huggingface"
+            ],
+            "title": "Method",
+            "default": "tfidf_textrank"
+          }
+        },
+        "type": "object",
+        "required": [
+          "text"
+        ],
+        "title": "SummarizeRequest"
+      },
+      "SummarizeResponse": {
+        "properties": {
+          "summary": {
+            "type": "string",
+            "title": "Summary"
+          },
+          "sentence_count": {
+            "type": "integer",
+            "title": "Sentence Count"
+          },
+          "language": {
+            "type": "string",
+            "title": "Language"
+          },
+          "method_used": {
+            "type": "string",
+            "title": "Method Used"
+          },
+          "latency_ms": {
+            "type": "number",
+            "title": "Latency Ms"
+          },
+          "under_2s_sla": {
+            "type": "boolean",
+            "title": "Under 2S Sla"
+          },
+          "input_words": {
+            "type": "integer",
+            "title": "Input Words"
+          },
+          "summary_words": {
+            "type": "integer",
+            "title": "Summary Words"
+          },
+          "compression_ratio": {
+            "type": "number",
+            "title": "Compression Ratio"
+          }
+        },
+        "type": "object",
+        "required": [
+          "summary",
+          "sentence_count",
+          "language",
+          "method_used",
+          "latency_ms",
+          "under_2s_sla",
+          "input_words",
+          "summary_words",
+          "compression_ratio"
+        ],
+        "title": "SummarizeResponse"
+      },
+      "ValidationError": {
+        "properties": {
+          "loc": {
+            "items": {
+              "anyOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "type": "integer"
+                }
+              ]
+            },
+            "type": "array",
+            "title": "Location"
+          },
+          "msg": {
+            "type": "string",
+            "title": "Message"
+          },
+          "type": {
+            "type": "string",
+            "title": "Error Type"
+          }
+        },
+        "type": "object",
+        "required": [
+          "loc",
+          "msg",
+          "type"
+        ],
+        "title": "ValidationError"
+      }
+    }
+  }
+}

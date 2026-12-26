@@ -1,0 +1,282 @@
+{
+  "project": "Sample Language Labs — Week 2 Improved (v2)",
+  "timestamp_utc": "2026-12-26T05:59:30.960471+00:00",
+  "dataset_hashes": {
+    "p99_test_articles.csv": "0093852490f8",
+    "summarization_articles_20.json": "f448dfd37daa",
+    "aiml_tech_tests.json": "0728426481d7"
+  },
+  "aggregates": {
+    "p99_lead3_all": {
+      "count": 20,
+      "rouge1_p_mean": 0.5569,
+      "rouge1_r_mean": 0.6848,
+      "rouge1_f1_mean": 0.6142,
+      "rouge1_f1_min": 0.5769,
+      "rouge1_f1_max": 0.6545,
+      "rouge2_f1_mean": 0.4428,
+      "rougeL_f1_mean": 0.4828,
+      "http_latency_mean_ms": 8.234,
+      "http_latency_p95_ms": 10.802,
+      "http_latency_max_ms": 13.174,
+      "all_under_2s": true,
+      "articles_ge_035": 20,
+      "sents_range": [
+        3,
+        3
+      ]
+    },
+    "p99_lead3_en": {
+      "count": 10,
+      "rouge1_p_mean": 0.522,
+      "rouge1_r_mean": 0.6565,
+      "rouge1_f1_mean": 0.5816,
+      "rouge1_f1_min": 0.5769,
+      "rouge1_f1_max": 0.5926,
+      "rouge2_f1_mean": 0.4069,
+      "rougeL_f1_mean": 0.4675,
+      "http_latency_mean_ms": 8.296,
+      "http_latency_p95_ms": 10.013,
+      "http_latency_max_ms": 10.677,
+      "all_under_2s": true,
+      "articles_ge_035": 10,
+      "sents_range": [
+        3,
+        3
+      ]
+    },
+    "p99_lead3_hi": {
+      "count": 10,
+      "rouge1_p_mean": 0.5917,
+      "rouge1_r_mean": 0.713,
+      "rouge1_f1_mean": 0.6467,
+      "rouge1_f1_min": 0.6415,
+      "rouge1_f1_max": 0.6545,
+      "rouge2_f1_mean": 0.4786,
+      "rougeL_f1_mean": 0.498,
+      "http_latency_mean_ms": 8.171,
+      "http_latency_p95_ms": 11.01,
+      "http_latency_max_ms": 13.174,
+      "all_under_2s": true,
+      "articles_ge_035": 10,
+      "sents_range": [
+        3,
+        3
+      ]
+    },
+    "p99_tr35_all": {
+      "count": 20,
+      "rouge1_p_mean": 0.4491,
+      "rouge1_r_mean": 0.6409,
+      "rouge1_f1_mean": 0.5278,
+      "rouge1_f1_min": 0.4444,
+      "rouge1_f1_max": 0.6129,
+      "rouge2_f1_mean": 0.4025,
+      "rougeL_f1_mean": 0.5113,
+      "http_latency_mean_ms": 9.18,
+      "http_latency_p95_ms": 10.568,
+      "http_latency_max_ms": 11.089,
+      "all_under_2s": true,
+      "articles_ge_035": 20,
+      "sents_range": [
+        3,
+        3
+      ]
+    },
+    "p99_tr35_en": {
+      "count": 10,
+      "rouge1_p_mean": 0.3928,
+      "rouge1_r_mean": 0.5277,
+      "rouge1_f1_mean": 0.4504,
+      "rouge1_f1_min": 0.4444,
+      "rouge1_f1_max": 0.4643,
+      "rouge2_f1_mean": 0.3154,
+      "rougeL_f1_mean": 0.4504,
+      "http_latency_mean_ms": 9.185,
+      "http_latency_p95_ms": 10.161,
+      "http_latency_max_ms": 10.541,
+      "all_under_2s": true,
+      "articles_ge_035": 10,
+      "sents_range": [
+        3,
+        3
+      ]
+    },
+    "p99_tr35_hi": {
+      "count": 10,
+      "rouge1_p_mean": 0.5054,
+      "rouge1_r_mean": 0.754,
+      "rouge1_f1_mean": 0.6052,
+      "rouge1_f1_min": 0.6,
+      "rouge1_f1_max": 0.6129,
+      "rouge2_f1_mean": 0.4897,
+      "rougeL_f1_mean": 0.5723,
+      "http_latency_mean_ms": 9.174,
+      "http_latency_p95_ms": 10.499,
+      "http_latency_max_ms": 11.089,
+      "all_under_2s": true,
+      "articles_ge_035": 10,
+      "sents_range": [
+        3,
+        3
+      ]
+    },
+    "p99_tr2_all": {
+      "count": 20,
+      "rouge1_p_mean": 0.5833,
+      "rouge1_r_mean": 0.5588,
+      "rouge1_f1_mean": 0.5708,
+      "rouge1_f1_min": 0.5333,
+      "rouge1_f1_max": 0.6122,
+      "rouge2_f1_mean": 0.4172,
+      "rougeL_f1_mean": 0.5499,
+      "http_latency_mean_ms": 8.869,
+      "http_latency_p95_ms": 9.655,
+      "http_latency_max_ms": 10.186,
+      "all_under_2s": true,
+      "articles_ge_035": 20,
+      "sents_range": [
+        2,
+        2
+      ]
+    },
+    "p99_tr2_en": {
+      "count": 10,
+      "rouge1_p_mean": 0.5514,
+      "rouge1_r_mean": 0.5277,
+      "rouge1_f1_mean": 0.5393,
+      "rouge1_f1_min": 0.5333,
+      "rouge1_f1_max": 0.5532,
+      "rouge2_f1_mean": 0.3805,
+      "rougeL_f1_mean": 0.5393,
+      "http_latency_mean_ms": 8.721,
+      "http_latency_p95_ms": 9.464,
+      "http_latency_max_ms": 9.627,
+      "all_under_2s": true,
+      "articles_ge_035": 10,
+      "sents_range": [
+        2,
+        2
+      ]
+    },
+    "p99_tr2_hi": {
+      "count": 10,
+      "rouge1_p_mean": 0.6152,
+      "rouge1_r_mean": 0.59,
+      "rouge1_f1_mean": 0.6023,
+      "rouge1_f1_min": 0.5957,
+      "rouge1_f1_max": 0.6122,
+      "rouge2_f1_mean": 0.4539,
+      "rougeL_f1_mean": 0.5605,
+      "http_latency_mean_ms": 9.016,
+      "http_latency_p95_ms": 9.802,
+      "http_latency_max_ms": 10.186,
+      "all_under_2s": true,
+      "articles_ge_035": 10,
+      "sents_range": [
+        2,
+        2
+      ]
+    },
+    "stress_tr35_en": {
+      "count": 20,
+      "rouge1_p_mean": 0.3276,
+      "rouge1_r_mean": 0.3872,
+      "rouge1_f1_mean": 0.3544,
+      "rouge1_f1_min": 0.2361,
+      "rouge1_f1_max": 0.4578,
+      "rouge2_f1_mean": 0.1166,
+      "rougeL_f1_mean": 0.261,
+      "http_latency_mean_ms": 8.446,
+      "http_latency_p95_ms": 13.01,
+      "http_latency_max_ms": 19.909,
+      "all_under_2s": true,
+      "articles_ge_035": 11,
+      "sents_range": [
+        4,
+        4
+      ]
+    }
+  },
+  "tech_tests_latency_ms": {
+    "mean": 7.29,
+    "max": 8.809
+  },
+  "acceptance_criteria": {
+    "latency_under_2s_p99_20": true,
+    "rouge1_ge_035_p99_20": true,
+    "rouge1_ge_035_stress_20": true,
+    "en_and_hi_supported": true,
+    "openapi_exported": true
+  },
+  "samples": {
+    "A01_en": {
+      "article_id": "A01",
+      "language": "en",
+      "summary_result": {
+        "summary": "The Nandpur council approved a new metro line on Monday. Officials said it will serve about 3900 residents in its first year. The council said a public dashboard will report progress.",
+        "sentence_count": 3,
+        "language": "en",
+        "method_used": "tfidf_textrank",
+        "latency_ms": 1.756,
+        "under_2s_sla": true,
+        "input_words": 77,
+        "summary_words": 31,
+        "compression_ratio": 0.4026
+      },
+      "reference_summary": "The Nandpur council approved a Rs 23 crore metro line to serve about 3900 residents. Work starts in March and takes eighteen months.",
+      "rouge": {
+        "rouge1": {
+          "precision": 0.3871,
+          "recall": 0.5217,
+          "f1": 0.4444
+        },
+        "rouge2": {
+          "precision": 0.2667,
+          "recall": 0.3636,
+          "f1": 0.3077
+        },
+        "rougeL": {
+          "precision": 0.3871,
+          "recall": 0.5217,
+          "f1": 0.4444
+        }
+      },
+      "meets_rouge1_target": true
+    },
+    "A11_hi": {
+      "article_id": "A11",
+      "language": "hi",
+      "summary_result": {
+        "summary": "Nandpur परिषद ने सोमवार को नई मेट्रो लाइन को मंज़ूरी दी। अधिकारियों के अनुसार पहले वर्ष में लगभग 3900 निवासियों को लाभ होगा। काम मार्च में शुरू होकर अठारह महीनों में पूरा होने की उम्मीद है।",
+        "sentence_count": 3,
+        "language": "hi",
+        "method_used": "tfidf_textrank",
+        "latency_ms": 1.276,
+        "under_2s_sla": true,
+        "input_words": 66,
+        "summary_words": 36,
+        "compression_ratio": 0.5455
+      },
+      "reference_summary": "Nandpur परिषद ने 23 करोड़ रुपये की मेट्रो लाइन को मंज़ूरी दी, जिससे लगभग 3900 निवासियों को लाभ होगा। काम मार्च में शुरू होगा।",
+      "rouge": {
+        "rouge1": {
+          "precision": 0.5,
+          "recall": 0.75,
+          "f1": 0.6
+        },
+        "rouge2": {
+          "precision": 0.4,
+          "recall": 0.6087,
+          "f1": 0.4828
+        },
+        "rougeL": {
+          "precision": 0.4722,
+          "recall": 0.7083,
+          "f1": 0.5667
+        }
+      },
+      "meets_rouge1_target": true
+    }
+  }
+}
