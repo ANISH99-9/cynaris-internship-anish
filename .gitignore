@@ -6,4 +6,6 @@ venv/
 .env
 *.zip
 build_notebooks_and_zips.py
+build_improved_notebooks_and_zips.py
 /data/
+/data_v2/

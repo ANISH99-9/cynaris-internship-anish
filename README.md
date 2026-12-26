@@ -9,8 +9,10 @@ Build a REST **text summarization API** using **FastAPI** that condenses long ar
 
 | Folder | Milestone | Key Files & Highlights |
 |---|---|---|
-| [`week1/`](./week1) | **Week 1: Dataset Prep + Baseline** | `Week1_1Page_Summary.pdf`, `week1_eda_and_baseline.py`, `week1_eda_and_baseline.ipynb`, cleaned datasets, plots, and baseline metrics (`aiml_user_churn.csv`, `aiml_support_tickets.csv`, `aiml_tech_tests.json`, + curated 20 EN / 5 HI corpus) |
-| [`week2/`](./week2) | **Week 2: FastAPI API (< 2s) + ROUGE-1 >= 0.35** | `app/main.py` (FastAPI + Swagger `/docs`), `app/summarizer.py` (`tfidf_textrank` + MMR, EN & HI), `Week2_Report_and_Metrics.pdf`, `week2_summarization_api_eval.ipynb`, `results/metric_table.md`, `results/latency_evidence.log`, `docs/openapi.json`, `tests/test_api.py` |
+| [`week1/`](./week1) | **Week 1 (v1): Dataset Prep + Baseline** | Original 3 portal packs + curated 20 EN / 5 HI corpus |
+| [`week1_improved/`](./week1_improved) | **Week 1 Improved (v2): All 5 Official Packs** | Adds `p99_test_articles.csv` (10 EN + 10 HI) & `p99_data_dictionary.md`, template audit, Lead-2/3/4 baselines, SHA-256 hashes, `Week1_Improved_1Page_Summary.pdf` |
+| [`week2/`](./week2) | **Week 2 (v1): FastAPI API + Evaluation** | FastAPI + Swagger `/docs` evaluated on curated 20 EN / 5 HI + `aiml_tech_tests.json` |
+| [`week2_improved/`](./week2_improved) | **Week 2 Improved (v2): Official p99 Benchmark** | Adds `/articles/benchmark` & `/articles/{id}/summarize`, evaluates official `p99_test_articles.csv` (`R1=0.5278` TR / `0.6142` Lead-3, max `11.09ms`) + diverse EN stress test (`R1=0.3544`), `Week2_Improved_Report_and_Metrics.pdf` |
 
 ## Key Verified Results
 
